@@ -1,0 +1,11 @@
+{
+  "app": {
+    "brand": "Tounes Alerts",
+    "title": "Carte des incidents",
+    "admin": "Admin",
+    "summary": "Résumé",
+    "summaryWater": "Pannes d'eau",
+    "summaryPower": "Pannes électriques",
+    "summaryRoad": "Routes inondées"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "app": {
+    "brand": "Tounes Alerts",
+    "title": "Incident map",
+    "admin": "Admin",
+    "summary": "Summary",
+    "summaryWater": "Water outages",
+    "summaryPower": "Power outages",
+    "summaryRoad": "Flooded roads"
+  }
+}
